@@ -3,7 +3,7 @@
   "grant_id": "765604",
   "programme": "H2020",
   "snapshot_date": "2026-12-31",
-  "submitted_at": "2027-01-01T13:22:48Z",
+  "submitted_at": "2027-01-01T13:32:59Z",
   "contributor": {
     "github_handle": "gitomato",
     "submission_method": "manual_pr"
@@ -25,7 +25,7 @@
     "category": "missing_or_incomplete_data",
     "confidence": "medium",
     "summary": "Horizon 2020 grant 765604 (MUMMERING): the CORDIS maximum EU contribution is €3,993,661.07 and the 26 listed partner rows sum to €3,812,835.72, leaving €180,825.35 (4.53%) not assigned to any listed partner. Accounting-rule codes on the record: none. None of the rows on the record accounts for the difference, and CORDIS publishes no amendment showing whether the amount was reduced, moved or left unused. No external source was examined for this grant, so the difference is left open. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
-    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public."
+    "limitations": "Live check on 1 January 2027: the EU contribution and the coordinator amount plus one other partner amount on the CORDIS fact sheet matched the record; remaining figures come from the CORDIS export dated 2026-12-31. Grant amendments, actual payments and final audited costs are not public."
   },
   "plain_english": {
     "what_is_this": "A doctoral training programme developing shared tools to analyse 3D images of engineering materials.",
@@ -35,9 +35,9 @@
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/765604/en",
-      "title": "CORDIS fact sheet — MUMMERING (765604), via CORDIS export of 2026-12-31",
+      "title": "CORDIS fact sheet — MUMMERING (765604)",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-31"
+      "accessed_date": "2027-01-01"
     }
   ]
 }

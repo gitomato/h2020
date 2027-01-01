@@ -3,7 +3,7 @@
   "grant_id": "802209",
   "programme": "H2020",
   "snapshot_date": "2026-12-31",
-  "submitted_at": "2027-01-01T13:22:48Z",
+  "submitted_at": "2027-01-01T13:32:59Z",
   "contributor": {
     "github_handle": "gitomato",
     "submission_method": "manual_pr"
@@ -25,7 +25,7 @@
     "category": "coordinator_change_or_insolvency",
     "confidence": "medium",
     "summary": "Horizon 2020 grant 802209 (MultiMotif): the CORDIS maximum EU contribution is €1,599,809.00 and the 1 listed partner row sums to €1,095,590.31, leaving €504,218.69 (31.52%) not assigned to any listed partner. Accounting-rule codes on the record: EU-R9. France's CEA announced in 2018 that the grant went to a CNRS researcher at the Institut de Biologie Structurale in Grenoble. CORDIS now lists only Forschungsverbund Berlin as host. This matches EU-R9 (former host no longer shown). The transfer date was not confirmed. The sources explain who is missing from the list, not the exact amount. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
-    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public. External pages were read as search-engine extracts, not in full."
+    "limitations": "Live check on 1 January 2027: the EU contribution and every listed partner amount on the CORDIS fact sheet matched the record; remaining figures come from the CORDIS export dated 2026-12-31. Grant amendments, actual payments and final audited costs are not public. External pages were read as search-engine extracts, not in full."
   },
   "plain_english": {
     "what_is_this": "Biology research on flexible proteins that help cells take in material from their surroundings.",
@@ -35,9 +35,9 @@
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/802209/en",
-      "title": "CORDIS fact sheet — MultiMotif (802209), via CORDIS export of 2026-12-31",
+      "title": "CORDIS fact sheet — MultiMotif (802209)",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-31"
+      "accessed_date": "2027-01-01"
     },
     {
       "url": "https://www.cea.fr/drf/irig/english/Pages/News/Awards/2018_Sigrid-Milles.aspx",

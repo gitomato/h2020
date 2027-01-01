@@ -3,7 +3,7 @@
   "grant_id": "788547",
   "programme": "H2020",
   "snapshot_date": "2026-12-31",
-  "submitted_at": "2027-01-01T13:22:48Z",
+  "submitted_at": "2027-01-01T13:32:59Z",
   "contributor": {
     "github_handle": "gitomato",
     "submission_method": "manual_pr"
@@ -25,7 +25,7 @@
     "category": "coordinator_change_or_insolvency",
     "confidence": "medium",
     "summary": "Horizon 2020 grant 788547 (APMPAL-HET): the CORDIS maximum EU contribution is €1,524,144.00 and the 1 listed partner row sums to €889,978.01, leaving €634,165.99 (41.61%) not assigned to any listed partner. Accounting-rule codes on the record: EU-R9. Academia Europaea's record shows that the principal investigator was at University College London from January 2019 to September 2020 and then, after a short period at the MOVE foundation, at CREI in Barcelona from October 2020. The grant started in September 2018; CORDIS now lists only CREI. This matches EU-R9 (former host no longer shown). Which earlier bodies held the grant was not confirmed. The sources explain who is missing from the list, not the exact amount. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
-    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public. External pages were read as search-engine extracts, not in full."
+    "limitations": "Live check on 1 January 2027: the EU contribution and every listed partner amount on the CORDIS fact sheet matched the record; remaining figures come from the CORDIS export dated 2026-12-31. Grant amendments, actual payments and final audited costs are not public. External pages were read as search-engine extracts, not in full."
   },
   "plain_english": {
     "what_is_this": "Economics research on how people's beliefs about the future affect share prices and government policy.",
@@ -35,9 +35,9 @@
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/788547/en",
-      "title": "CORDIS fact sheet — APMPAL-HET (788547), via CORDIS export of 2026-12-31",
+      "title": "CORDIS fact sheet — APMPAL-HET (788547)",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-31"
+      "accessed_date": "2027-01-01"
     },
     {
       "url": "https://www.ae-info.org/ae/User/Marcet_Albert",

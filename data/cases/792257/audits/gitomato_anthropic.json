@@ -3,7 +3,7 @@
   "grant_id": "792257",
   "programme": "H2020",
   "snapshot_date": "2026-12-31",
-  "submitted_at": "2027-01-01T13:22:48Z",
+  "submitted_at": "2027-01-01T13:32:59Z",
   "contributor": {
     "github_handle": "gitomato",
     "submission_method": "manual_pr"
@@ -25,7 +25,7 @@
     "category": "missing_or_incomplete_data",
     "confidence": "medium",
     "summary": "Horizon 2020 grant 792257 (SpiralG): the CORDIS maximum EU contribution is €4,029,199.90 and the 4 listed partner rows sum to €3,081,072.08, leaving €948,127.82 (23.53%) not assigned to any listed partner. Accounting-rule codes on the record: none. None of the rows on the record accounts for the difference, and CORDIS publishes no amendment showing whether the amount was reduced, moved or left unused. No external source was examined for this grant, so the difference is left open. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
-    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public."
+    "limitations": "Live check on 1 January 2027: the EU contribution and every listed partner amount on the CORDIS fact sheet matched the record; remaining figures come from the CORDIS export dated 2026-12-31. Grant amendments, actual payments and final audited costs are not public."
   },
   "plain_english": {
     "what_is_this": "An industrial project producing a natural blue food colouring from spirulina algae and making use of the whole plant.",
@@ -35,9 +35,9 @@
   "sources": [
     {
       "url": "https://cordis.europa.eu/project/id/792257/en",
-      "title": "CORDIS fact sheet — SpiralG (792257), via CORDIS export of 2026-12-31",
+      "title": "CORDIS fact sheet — SpiralG (792257)",
       "source_type": "official_eu",
-      "accessed_date": "2026-12-31"
+      "accessed_date": "2027-01-01"
     }
   ]
 }
