@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "818473",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1999632.0,
+    "sum_partner_allocations_eur": 1834816.14,
+    "allocation_gap_eur": 164815.86,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "missing_or_incomplete_data",
+    "confidence": "medium",
+    "summary": "Horizon 2020 grant 818473 (DIMENSION): the CORDIS maximum EU contribution is €1,999,632.00 and the 1 listed partner row sums to €1,834,816.14, leaving €164,815.86 (8.24%) not assigned to any listed partner. Accounting-rule codes on the record: EU-R9. The record carries the EU-R9 clue that a former host may have been removed from the list. No public source confirming a change of host was examined for this grant, so the difference is left open rather than explained. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public."
+  },
+  "plain_english": {
+    "what_is_this": "Research on faster computer models that use live data to design and produce better materials.",
+    "whats_the_issue": "The EU set a maximum of €2.00 million, but the only partner listed accounts for €1.83 million. That leaves €164,816 with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "The lead scientist may have changed university, which can remove the first one from the list, but this was not confirmed. No public document consulted shows where the remainder went."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/818473/en",
+      "title": "CORDIS fact sheet — DIMENSION (818473), via CORDIS export of 2026-12-31",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-31"
+    }
+  ]
+}

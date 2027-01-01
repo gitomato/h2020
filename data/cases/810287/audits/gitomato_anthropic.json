@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "810287",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 8333331.0,
+    "sum_partner_allocations_eur": 5179476.31,
+    "allocation_gap_eur": 3153854.69,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "medium",
+    "summary": "Horizon 2020 grant 810287 (BCLLatlas): the CORDIS maximum EU contribution is €8,333,331.00 and the 3 listed partner rows sum to €5,179,476.31, leaving €3,153,854.69 (37.85%) not assigned to any listed partner. Accounting-rule codes on the record: EU-R9. The coordinator listed today, the CNAG consortium, is a legal entity newly created when the national genomics centre split from the Centre for Genomic Regulation (CRG); CRG's annual reports say the process started in 2022 and that CNAG became fully independent on 1 July 2023. The grant started in April 2019, before that entity existed, and CRG is absent from the partner rows. This matches EU-R9 (former host no longer shown). The sources explain who is missing from the list, not the exact amount. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Live check on 1 January 2027: the coordinator amount on the CORDIS fact sheet matched the record; remaining figures come from the CORDIS export dated 2026-12-31. Grant amendments, actual payments and final audited costs are not public. External pages were read as search-engine extracts, not in full."
+  },
+  "plain_english": {
+    "what_is_this": "Medical research that studies healthy blood cells one by one to understand how they turn into a common form of leukaemia.",
+    "whats_the_issue": "The EU set a maximum of €8.33 million, but the 3 partners listed account for €5.18 million. That leaves €3.15 million with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "The genomics centre leading the work left its parent institute in 2023 and became a separate body. The list shows the new body but not the old one, so the earlier share probably dropped out of view."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/810287/en",
+      "title": "CORDIS fact sheet — BCLLatlas (810287)",
+      "source_type": "official_eu",
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://www.crg.eu/sites/default/files/crg/annual_report_crg_2022_eng.pdf",
+      "title": "Centre for Genomic Regulation — Annual Report 2022",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://www.crg.eu/sites/default/files/crg/annual_report_crg_2023_eng.pdf",
+      "title": "Centre for Genomic Regulation — Annual Report 2023",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
+    }
+  ]
+}

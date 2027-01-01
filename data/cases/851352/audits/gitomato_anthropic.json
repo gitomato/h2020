@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "851352",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1499830.0,
+    "sum_partner_allocations_eur": 179202.81,
+    "allocation_gap_eur": 1320627.19,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Horizon 2020 grant 851352 (MAMEMS): the CORDIS maximum EU contribution is €1,499,830.00 and the 2 listed partner rows sum to €179,202.81, leaving €1,320,627.19 (88.05%) not assigned to any listed partner. Accounting-rule codes on the record: EU-R9. The Austrian Academy of Sciences, a partner in the project, states that the project was carried out at Johannes Gutenberg University Mainz until 2024 and at LMU Munich from 2024. CORDIS now lists LMU Munich and the Academy but not Mainz. This matches EU-R9 (former host no longer shown). The sources explain who is missing from the list, not the exact amount. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Live check on 1 January 2027: the EU contribution and the coordinator amount on the CORDIS fact sheet matched the record; remaining figures come from the CORDIS export dated 2026-12-31. Grant amendments, actual payments and final audited costs are not public. External pages were read as search-engine extracts, not in full."
+  },
+  "plain_english": {
+    "what_is_this": "A history project on the monks of Mount Athos in Greece and their ties with the medieval eastern Mediterranean.",
+    "whats_the_issue": "The EU set a maximum of €1.50 million, but the 2 partners listed account for €179,203. That leaves €1.32 million with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "The project moved from the University of Mainz to LMU Munich in 2024. The list no longer shows Mainz, where most of the project's time was spent, so its share is missing from the total."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/851352/en",
+      "title": "CORDIS fact sheet — MAMEMS (851352)",
+      "source_type": "official_eu",
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://www.oeaw.ac.at/acdh/research/dh-research-infrastructure/activities/web-development/mamems",
+      "title": "Austrian Academy of Sciences — MAMEMS project page",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "852818",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1792151.0,
+    "sum_partner_allocations_eur": 585472.64,
+    "allocation_gap_eur": 1206678.36,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Horizon 2020 grant 852818 (STEP): the CORDIS maximum EU contribution is €1,792,151.00 and the 1 listed partner row sums to €585,472.64, leaving €1,206,678.36 (67.33%) not assigned to any listed partner. Accounting-rule codes on the record: EU-R9. Johannes Gutenberg University Mainz announced in 2019 that the grant would run there. Heinrich Heine University Düsseldorf, the only host now in CORDIS, states that the trap was designed and built in Mainz in 2020-2022 under grant 852818. This matches EU-R9 (former host no longer shown). The sources explain who is missing from the list, not the exact amount. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Live check on 1 January 2027: the EU contribution and the single host amount on the CORDIS fact sheet matched the record; remaining figures come from the CORDIS export dated 2026-12-31. Grant amendments, actual payments and final audited costs are not public. External pages were read as search-engine extracts, not in full."
+  },
+  "plain_english": {
+    "what_is_this": "Physics research building a portable trap to move antiprotons out of CERN and measure them very precisely elsewhere.",
+    "whats_the_issue": "The EU set a maximum of €1.79 million, but the only partner listed accounts for €585,473. That leaves €1.21 million with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "The project began at the University of Mainz and later moved to Düsseldorf. The list shows only Düsseldorf's share, so the money used in Mainz is probably just not displayed."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/852818/en",
+      "title": "CORDIS fact sheet — STEP (852818)",
+      "source_type": "official_eu",
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://press.uni-mainz.de/christian-smorra-receives-erc-starting-grant-for-antimatter-research/",
+      "title": "Johannes Gutenberg University Mainz — press release, 24 September 2019",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://www.antimatter.hhu.de/en/about-us/base-step",
+      "title": "Heinrich Heine University Düsseldorf — BASE-STEP page",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
+    }
+  ]
+}

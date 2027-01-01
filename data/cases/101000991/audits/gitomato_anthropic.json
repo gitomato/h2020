@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101000991",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1983193.0,
+    "sum_partner_allocations_eur": 1760343.76,
+    "allocation_gap_eur": 222849.24,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "high",
+    "summary": "Horizon 2020 grant 101000991 (IberLAND): the CORDIS maximum EU contribution is €1,983,193.00 and the 1 listed partner row sums to €1,760,343.76, leaving €222,849.24 (11.24%) not assigned to any listed partner. Accounting-rule codes on the record: EU-R9. The Max Planck Institute for Legal History and Legal Theory lists the principal investigator as leader of this grant at the institute from November 2021 and as associate professor at Leibniz University Hannover from August 2022. CORDIS now lists only Hannover, and its periodic report says the project is hosted there. This matches EU-R9 (former host no longer shown). The sources explain who is missing from the list, not the exact amount. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public. External pages were read as search-engine extracts, not in full."
+  },
+  "plain_english": {
+    "what_is_this": "A history project on how land was held and governed in the Spanish and Portuguese empires before modern property law.",
+    "whats_the_issue": "The EU set a maximum of €1.98 million, but the only partner listed accounts for €1.76 million. That leaves €222,849 with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "The project started at a Max Planck institute in Frankfurt in 2021 and moved to the University of Hannover. The list shows only Hannover, so the earlier share is probably just not displayed."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101000991/en",
+      "title": "CORDIS fact sheet — IberLAND (101000991), via CORDIS export of 2026-12-31",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.lhlt.mpg.de/bastias-saavedra",
+      "title": "Max Planck Institute for Legal History and Legal Theory — profile",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://cordis.europa.eu/project/id/101000991/reporting",
+      "title": "CORDIS — IberLAND periodic reporting",
+      "source_type": "official_eu",
+      "accessed_date": "2027-01-01"
+    }
+  ]
+}

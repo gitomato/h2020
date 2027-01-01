@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "642976",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4103572.68,
+    "sum_partner_allocations_eur": 3817297.44,
+    "allocation_gap_eur": 286275.24,
+    "partner_row_count": 7,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "other_documented_factor",
+    "confidence": "medium",
+    "summary": "Horizon 2020 grant 642976 (NanoHeal): the CORDIS maximum EU contribution is €4,103,572.68 and the 7 listed partner rows sum to €3,817,297.44, leaving €286,275.24 (6.98%) not assigned to any listed partner. Accounting-rule codes on the record: EU-R9. One partner row, NORCE RESEARCH AS, shows €0 EU contribution and a total cost of €286,275.24, equal to the gap to the cent; adding up all partners' total costs gives exactly the ceiling. This is the pattern described in EU-R9 for a change of legal entity, but no public document confirming such a change was checked. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public."
+  },
+  "plain_english": {
+    "what_is_this": "A doctoral training network studying how natural molecules can make cement and similar materials stronger.",
+    "whats_the_issue": "The EU set a maximum of €4.10 million, but the 7 partners listed account for €3.82 million. That leaves €286,275 with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "One Norwegian partner is listed with a zero EU share, yet its costs equal the missing amount to the cent. That points to how the record was filled in, although no document confirming the reason was found."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/642976/en",
+      "title": "CORDIS fact sheet — NanoHeal (642976), via CORDIS export of 2026-12-31",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-31"
+    }
+  ]
+}

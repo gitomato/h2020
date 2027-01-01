@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "758382",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1488763.0,
+    "sum_partner_allocations_eur": 1336582.63,
+    "allocation_gap_eur": 152180.37,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "missing_or_incomplete_data",
+    "confidence": "medium",
+    "summary": "Horizon 2020 grant 758382 (GUPPYCon): the CORDIS maximum EU contribution is €1,488,763.00 and the 1 listed partner row sums to €1,336,582.63, leaving €152,180.37 (10.22%) not assigned to any listed partner. Accounting-rule codes on the record: EU-R9. The record carries the EU-R9 clue that a former host may have been removed from the list. No public source confirming a change of host was examined for this grant, so the difference is left open rather than explained. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public."
+  },
+  "plain_english": {
+    "what_is_this": "Research on whether guppy fish in different Trinidad rivers evolved the same traits through the same genes.",
+    "whats_the_issue": "The EU set a maximum of €1.49 million, but the only partner listed accounts for €1.34 million. That leaves €152,180 with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "The lead scientist may have changed university, which can remove the first one from the list, but this was not confirmed. No public document consulted shows where the remainder went."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/758382/en",
+      "title": "CORDIS fact sheet — GUPPYCon (758382), via CORDIS export of 2026-12-31",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-31"
+    }
+  ]
+}

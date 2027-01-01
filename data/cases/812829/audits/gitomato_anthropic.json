@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "812829",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4011939.0,
+    "sum_partner_allocations_eur": 3737136.96,
+    "allocation_gap_eur": 274802.04,
+    "partner_row_count": 18,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "missing_or_incomplete_data",
+    "confidence": "medium",
+    "summary": "Horizon 2020 grant 812829 (aDDRess): the CORDIS maximum EU contribution is €4,011,939.00 and the 18 listed partner rows sum to €3,737,136.96, leaving €274,802.04 (6.85%) not assigned to any listed partner. Accounting-rule codes on the record: none. None of the rows on the record accounts for the difference, and CORDIS publishes no amendment showing whether the amount was reduced, moved or left unused. No external source was examined for this grant, so the difference is left open. The gap (€274,802.04) equals the amount listed for each of two partners, Université Paris Cité and CNRS. That may reflect a standard training allocation, but it does not identify what happened. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public."
+  },
+  "plain_english": {
+    "what_is_this": "A doctoral training programme on how cells repair damaged DNA and what goes wrong in disease and ageing.",
+    "whats_the_issue": "The EU set a maximum of €4.01 million, but the 18 partners listed account for €3.74 million. That leaves €274,802 with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "Partners can leave or budgets can change during a project, but the public record does not say what happened here. The grant amendments that would settle it are not published."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/812829/en",
+      "title": "CORDIS fact sheet — aDDRess (812829), via CORDIS export of 2026-12-31",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-31"
+    }
+  ]
+}

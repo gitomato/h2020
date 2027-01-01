@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "643921",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4932902.25,
+    "sum_partner_allocations_eur": 4518006.0,
+    "allocation_gap_eur": 414896.25,
+    "partner_row_count": 10,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "missing_or_incomplete_data",
+    "confidence": "medium",
+    "summary": "Horizon 2020 grant 643921 (UnCoVerCPS): the CORDIS maximum EU contribution is €4,932,902.25 and the 10 listed partner rows sum to €4,518,006.00, leaving €414,896.25 (8.41%) not assigned to any listed partner. Accounting-rule codes on the record: none. None of the rows on the record accounts for the difference, and CORDIS publishes no amendment showing whether the amount was reduced, moved or left unused. No external source was examined for this grant, so the difference is left open. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public."
+  },
+  "plain_english": {
+    "what_is_this": "Research on proving that computer-controlled machines, such as automated vehicles, behave safely.",
+    "whats_the_issue": "The EU set a maximum of €4.93 million, but the 10 partners listed account for €4.52 million. That leaves €414,896 with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "Partners can leave or budgets can change during a project, but the public record does not say what happened here. The grant amendments that would settle it are not published."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/643921/en",
+      "title": "CORDIS fact sheet — UnCoVerCPS (643921), via CORDIS export of 2026-12-31",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-31"
+    }
+  ]
+}

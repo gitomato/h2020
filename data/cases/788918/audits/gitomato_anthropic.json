@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "788918",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1656145.0,
+    "sum_partner_allocations_eur": 1031645.0,
+    "allocation_gap_eur": 624500.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "medium",
+    "summary": "Horizon 2020 grant 788918 (Topics in Behavioral): the CORDIS maximum EU contribution is €1,656,145.00 and the 2 listed partner rows sum to €1,031,645.00, leaving €624,500.00 (37.71%) not assigned to any listed partner. Accounting-rule codes on the record: EU-R9. The principal investigator's CV (September 2024) lists this grant for 2018-2023, a professorship at Central European University from 2012, and a move to the briq institute and the University of Bonn in 2022. CORDIS now lists a Bonn institute as coordinator and no Central European University row. This matches EU-R9 (former host no longer shown). The sources explain who is missing from the list, not the exact amount. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public. External pages were read as search-engine extracts, not in full."
+  },
+  "plain_english": {
+    "what_is_this": "Economics research that builds realistic human psychology into theories of how people and markets behave.",
+    "whats_the_issue": "The EU set a maximum of €1.66 million, but the 2 partners listed account for €1.03 million. That leaves €624,500 with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "The lead economist moved from Central European University to Bonn in 2022, late in the project. The list shows no share for the former university, so that part is probably just not displayed."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/788918/en",
+      "title": "CORDIS fact sheet — Topics in Behavioral (788918), via CORDIS export of 2026-12-31",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.wiwi.uni-bonn.de/koszegi/botondcv.pdf",
+      "title": "University of Bonn — curriculum vitae, September 2024",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
+    }
+  ]
+}

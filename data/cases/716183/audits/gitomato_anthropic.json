@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "716183",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1499853.0,
+    "sum_partner_allocations_eur": 1174824.25,
+    "allocation_gap_eur": 325028.75,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "medium",
+    "summary": "Horizon 2020 grant 716183 (INTERESTS): the CORDIS maximum EU contribution is €1,499,853.00 and the 1 listed partner row sums to €1,174,824.25, leaving €325,028.75 (21.67%) not assigned to any listed partner. Accounting-rule codes on the record: EU-R9. Leiden University lists this project, with its 2017-2022 duration and research team, among its own. Utrecht University now presents the principal investigator as its professor and is the only host in CORDIS. This matches EU-R9 (former host no longer shown). The transfer date was not confirmed. The sources explain who is missing from the list, not the exact amount. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public. External pages were read as search-engine extracts, not in full."
+  },
+  "plain_english": {
+    "what_is_this": "A study of how teenagers and students juggle several interests when choosing studies and a career.",
+    "whats_the_issue": "The EU set a maximum of €1.50 million, but the only partner listed accounts for €1.17 million. That leaves €325,029 with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "The project ran at Leiden University before moving to Utrecht University. The list shows only Utrecht, so the part used in Leiden is probably just not displayed."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/716183/en",
+      "title": "CORDIS fact sheet — INTERESTS (716183), via CORDIS export of 2026-12-31",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.universiteitleiden.nl/en/research/research-projects/iclon/lost-in-transition",
+      "title": "Leiden University — Lost in transition project page",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://www.uu.nl/staff/sfakkerman",
+      "title": "Utrecht University — staff profile",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
+    }
+  ]
+}

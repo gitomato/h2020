@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "101001284",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1999992.0,
+    "sum_partner_allocations_eur": 1407391.45,
+    "allocation_gap_eur": 592600.55,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "medium",
+    "summary": "Horizon 2020 grant 101001284 (KIDSNGROUPS): the CORDIS maximum EU contribution is €1,999,992.00 and the 1 listed partner row sums to €1,407,391.45, leaving €592,600.55 (29.63%) not assigned to any listed partner. Accounting-rule codes on the record: EU-R9. The University of Würzburg announced in December 2020 that one of its professors had won this grant. CORDIS now lists only the University of Konstanz as host. This matches EU-R9 (former host no longer shown). The transfer date was not confirmed. The sources explain who is missing from the list, not the exact amount. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public. External pages were read as search-engine extracts, not in full."
+  },
+  "plain_english": {
+    "what_is_this": "A study of how children come to favour their own group over others, and what that means for living together.",
+    "whats_the_issue": "The EU set a maximum of €2.00 million, but the only partner listed accounts for €1.41 million. That leaves €592,601 with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "The grant was won at the University of Würzburg but is now listed at the University of Konstanz. Any share used in Würzburg is probably just not displayed."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/101001284/en",
+      "title": "CORDIS fact sheet — KIDSNGROUPS (101001284), via CORDIS export of 2026-12-31",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/erc-consolidator-grant-for-christina-felfe/",
+      "title": "University of Würzburg — news, 9 December 2020",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "871072",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 24767360.43,
+    "sum_partner_allocations_eur": 20417631.73,
+    "allocation_gap_eur": 4349728.7,
+    "partner_row_count": 27,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "other_documented_factor",
+    "confidence": "medium",
+    "summary": "Horizon 2020 grant 871072 (EURIZON): the CORDIS maximum EU contribution is €24,767,360.43 and the 27 listed partner rows sum to €20,417,631.73, leaving €4,349,728.70 (17.56%) not assigned to any listed partner. Accounting-rule codes on the record: none. DESY, the coordinator, reported at the March 2025 closing event that the European Commission ended the participation of Russian institutions after the 2022 invasion of Ukraine, that the remaining consortium ended the participation of the JINR institute, and that 27 beneficiaries remained. The 27 rows in CORDIS match that final consortium. This is consistent with EU-R9 (removed participants no longer shown). The sources explain who is missing from the list, not the exact amount. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Live check on 1 January 2027: the EU contribution and most partner amounts on the CORDIS fact sheet matched the record; remaining figures come from the CORDIS export dated 2026-12-31. Grant amendments, actual payments and final audited costs are not public. External pages were read as search-engine extracts, not in full."
+  },
+  "plain_english": {
+    "what_is_this": "A European research network that develops technology for large science facilities and, since 2022, supports Ukrainian scientists and laboratories.",
+    "whats_the_issue": "The EU set a maximum of €24.77 million, but the 27 partners listed account for €20.42 million. That leaves €4.35 million with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "Russian institutions were removed from the project after the 2022 invasion of Ukraine. The list shows only the 27 partners that stayed, so sums set aside for former partners may no longer appear."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/871072/en",
+      "title": "CORDIS fact sheet — EURIZON (871072)",
+      "source_type": "official_eu",
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://indico.desy.de/event/47829/contributions/185172/attachments/96455/132369/EURIZON%20event%20Brussels%2028032025-%20J%C3%BCrgen%20Eschke.pdf",
+      "title": "DESY — EURIZON Closing Event slides, 28 March 2025",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
+    }
+  ]
+}

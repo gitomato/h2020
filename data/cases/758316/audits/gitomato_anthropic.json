@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "758316",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1500000.0,
+    "sum_partner_allocations_eur": 1271093.01,
+    "allocation_gap_eur": 228906.99,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "medium",
+    "summary": "Horizon 2020 grant 758316 (MajorNet): the CORDIS maximum EU contribution is €1,500,000.00 and the 1 listed partner row sums to €1,271,093.01, leaving €228,906.99 (15.26%) not assigned to any listed partner. Accounting-rule codes on the record: EU-R9. An article on Ukrainian ERC grantees placed the principal investigator at ETH Zurich when the grant was awarded. EPFL in Lausanne, where she became professor, states that the work is carried out under grant 758316 and is now the only host in CORDIS. This matches EU-R9 (former host no longer shown). The transfer date was not confirmed. The sources explain who is missing from the list, not the exact amount. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public. External pages were read as search-engine extracts, not in full."
+  },
+  "plain_english": {
+    "what_is_this": "Physics research searching for a new kind of heavy neutrino in particle collisions at CERN.",
+    "whats_the_issue": "The EU set a maximum of €1.50 million, but the only partner listed accounts for €1.27 million. That leaves €228,907 with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "The lead physicist was at ETH Zurich when the grant was won and later moved to Lausanne. The list shows only Lausanne, so any earlier share is probably just not displayed."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/758316/en",
+      "title": "CORDIS fact sheet — MajorNet (758316), via CORDIS export of 2026-12-31",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-31"
+    },
+    {
+      "url": "https://people.epfl.ch/lesya.shchutska/?lang=en",
+      "title": "EPFL — staff profile citing grant 758316",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
+    },
+    {
+      "url": "https://ukrainet.eu/?p=736",
+      "title": "UkraiNet — article on ERC grantees",
+      "source_type": "news_or_third_party",
+      "accessed_date": "2027-01-01"
+    }
+  ]
+}

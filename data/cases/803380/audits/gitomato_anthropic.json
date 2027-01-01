@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "803380",
+  "programme": "H2020",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2027-01-01T13:22:48Z",
+  "contributor": {
+    "github_handle": "gitomato",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "anthropic",
+    "model": "claude-opus-5-6",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 917500.0,
+    "sum_partner_allocations_eur": 366338.9,
+    "allocation_gap_eur": 551161.1,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "coordinator_change_or_insolvency",
+    "confidence": "medium",
+    "summary": "Horizon 2020 grant 803380 (SkewPref): the CORDIS maximum EU contribution is €917,500.00 and the 1 listed partner row sums to €366,338.90, leaving €551,161.10 (60.07%) not assigned to any listed partner. Accounting-rule codes on the record: EU-R9. Heidelberg University states that the principal investigator joined in 2022 after a professorship at the Frankfurt School of Finance and Management. The grant started in March 2019. CORDIS now lists only Heidelberg, while indexed copies of the same CORDIS page in other languages showed two beneficiaries. This matches EU-R9 (former host no longer shown). The sources explain who is missing from the list, not the exact amount. The maximum contribution is a ceiling, not money paid; an arithmetic difference does not show that funds are missing.",
+    "limitations": "Figures come from the CORDIS export dated 2026-12-31 held in this repository; the live fact sheet was not opened for this scorecard. Grant amendments, actual payments and final audited costs are not public. External pages were read as search-engine extracts, not in full."
+  },
+  "plain_english": {
+    "what_is_this": "Economics research on how people react to rare events with very large consequences, such as crashes or jackpots.",
+    "whats_the_issue": "The EU set a maximum of €917,500, but the only partner listed accounts for €366,339. That leaves €551,161 with no name next to it. This is a budget limit, not money paid out.",
+    "why_might_that_happen": "The lead economist moved from the Frankfurt School to Heidelberg University in 2022. The list now shows only Heidelberg, so the earlier share is probably just not displayed."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/803380/en",
+      "title": "CORDIS fact sheet — SkewPref (803380), via CORDIS export of 2026-12-31",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-31"
+    },
+    {
+      "url": "https://www.awi.uni-heidelberg.de/en/node/386",
+      "title": "Heidelberg University — chair holder profile",
+      "source_type": "official_external_record",
+      "accessed_date": "2027-01-01"
+    }
+  ]
+}
